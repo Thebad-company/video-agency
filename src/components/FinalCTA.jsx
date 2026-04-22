@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Badge = ({ text, className = "", isGradient = false }) => (
   <div className={`absolute px-4 py-2 rounded-full text-[10px] md:text-sm font-bold shadow-2xl transition-transform hover:scale-110 whitespace-nowrap ${isGradient ? 'bg-gradient-to-r from-[#00d2ff] to-[#3a7bd5] text-white' : 'bg-[#1a1a1a] text-gray-300 border border-white/10'} ${className}`}>
@@ -44,14 +45,14 @@ const FinalCTA = () => {
               Whether it's a one-off edit or a full channel transformation, <br className="hidden md:block" /> we're ready when you are. Let's talk ideas.
             </p>
 
-            <button className="inline-flex items-center gap-4 bg-white text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all hover:scale-105 shadow-[0_20px_40px_rgba(255,255,255,0.1)] group/btn">
+            <Link to="/contact" className="inline-flex items-center gap-4 bg-white text-black px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition-all hover:scale-105 shadow-[0_20px_40px_rgba(255,255,255,0.1)] group/btn">
               Book a Call 
               <div className="w-10 h-10 bg-gradient-to-r from-[#00d2ff] to-[#3a7bd5] rounded-full flex items-center justify-center transition-transform group-hover/btn:translate-x-1">
                 <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
               </div>
-            </button>
+            </Link>
           </div>
 
           {/* Floating Badges */}

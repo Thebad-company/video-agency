@@ -7,6 +7,10 @@ import WhoWeHelp from './pages/WhoWeHelp';
 import AboutPage from './pages/AboutPage';
 import Contact from './pages/Contact';
 import Services from './pages/Services';
+import Blog from './pages/Blog';
+import PostPage from './pages/PostPage';
+import Terms from './pages/Terms';
+import Privacy from './pages/Privacy';
 import Footer from './components/Footer';
 
 const App = () => {
@@ -33,6 +37,10 @@ const App = () => {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/blog" element={<Blog />} />
+          <Route path="/blog/:id" element={<PostPage />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/privacy" element={<Privacy />} />
         </Routes>
         <Footer />
       </div>

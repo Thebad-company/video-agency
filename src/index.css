@@ -94,15 +94,15 @@ body {
 
 .brush-reveal-img {
     --reveal-progress: 0;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg stroke='%23000' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M 80,200 Q 200,150 320,220' stroke-width='120'/%3E%3Cpath d='M 100,120 Q 200,80 300,150' stroke-width='100'/%3E%3Cpath d='M 90,280 Q 200,320 310,260' stroke-width='100'/%3E%3Cpath d='M 40,160 Q 80,100 120,180' stroke-width='60'/%3E%3Cpath d='M 350,180 Q 380,250 320,280' stroke-width='50'/%3E%3Cpath d='M 150,50 L 180,100' stroke-width='40'/%3E%3Cpath d='M 250,350 L 220,300' stroke-width='50'/%3E%3C/g%3E%3C/svg%3E");
-    -webkit-mask-size: calc(var(--reveal-progress) * 130%);
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cpath d='M200 20C320 20 380 80 380 200C380 320 320 380 200 380C80 380 20 320 20 200C20 80 80 20 200 20Z' fill='%23000'/%3E%3C/svg%3E");
+    -webkit-mask-size: calc(var(--reveal-progress) * 110%);
     -webkit-mask-position: center;
     -webkit-mask-repeat: no-repeat;
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg stroke='%23000' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M 80,200 Q 200,150 320,220' stroke-width='120'/%3E%3Cpath d='M 100,120 Q 200,80 300,150' stroke-width='100'/%3E%3Cpath d='M 90,280 Q 200,320 310,260' stroke-width='100'/%3E%3Cpath d='M 40,160 Q 80,100 120,180' stroke-width='60'/%3E%3Cpath d='M 350,180 Q 380,250 320,280' stroke-width='50'/%3E%3Cpath d='M 150,50 L 180,100' stroke-width='40'/%3E%3Cpath d='M 250,350 L 220,300' stroke-width='50'/%3E%3C/g%3E%3C/svg%3E");
-    mask-size: calc(var(--reveal-progress) * 130%);
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cpath d='M200 20C320 20 380 80 380 200C380 320 320 380 200 380C80 380 20 320 20 200C20 80 80 20 200 20Z' fill='%23000'/%3E%3C/svg%3E");
+    mask-size: calc(var(--reveal-progress) * 110%);
     mask-position: center;
     mask-repeat: no-repeat;
-    transition: -webkit-mask-size 0.1s ease-out, mask-size 0.1s ease-out;
+    transition: -webkit-mask-size 0.2s cubic-bezier(0.23, 1, 0.32, 1), mask-size 0.2s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .bg-grain {

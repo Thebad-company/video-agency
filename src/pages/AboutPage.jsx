@@ -17,7 +17,7 @@ const AboutPage = () => {
               We <span className="text-gradient">Architect</span> Growth.
             </h1>
             <p className="text-text-secondary text-xl font-medium leading-relaxed max-w-xl">
-              VA was born from a simple observation: creators and brands are burning out on production bottlenecks. We built a subscription service that removes the friction, giving you elite-level production on tap.
+              Infinitium was born from a simple observation: creators and brands are burning out on production bottlenecks. We built a subscription service that removes the friction, giving you elite-level production on tap.
             </p>
           </div>
           <div className="relative">
@@ -45,10 +45,10 @@ const AboutPage = () => {
 
         {/* Narrative Section */}
         <div className="max-w-4xl">
-           <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-12">The <span className="text-gradient">Identity</span> Behind VA</h2>
+           <h2 className="text-4xl md:text-6xl font-black text-text-primary mb-12">The <span className="text-gradient">Identity</span> Behind Infinitium</h2>
            <div className="space-y-8 text-xl text-text-secondary font-medium leading-relaxed">
               <p>
-                 Behind the screens at VA is a collective of designers, storytellers, and technical editors who live at the intersection of psychology and cinema. We understand that a video isn't just a file—it's an asset designed to perform.
+                 Behind the screens at Infinitium is a collective of designers, storytellers, and technical editors who live at the intersection of psychology and cinema. We understand that a video isn't just a file—it's an asset designed to perform.
               </p>
               <p>
                  Based on the principles of high-retention editing, we've helped hundreds of clients go from erratic posting schedules to consistent, high-impact visibility. Whether you're a 10M subscriber YouTuber or a boutique brand launching your first ad, we treat your content with the same surgical precision.

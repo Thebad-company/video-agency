@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const ServiceCard = ({ title, description, img, features }) => (
   <div className="bg-card-bg border border-border-color rounded-[2.5rem] overflow-hidden group hover:shadow-2xl transition-all duration-500 flex flex-col h-full">
@@ -89,9 +90,9 @@ const Services = () => {
            <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-[#00d2ff]/5 to-[#3a7bd5]/5 pointer-events-none"></div>
            <h2 className="text-4xl md:text-5xl font-black text-text-primary mb-8 relative z-10">Don't see what you need?</h2>
            <p className="text-text-secondary text-lg mb-12 relative z-10 max-w-xl mx-auto font-medium">We specialize in custom solutions for complex production needs. Let's discuss your specific project goals.</p>
-           <button className="bg-gradient-to-r from-[#00d2ff] to-[#3a7bd5] text-white font-black uppercase tracking-widest px-12 py-5 rounded-full hover:scale-105 transition-all relative z-10 shadow-xl shadow-cyan-400/20">
+           <Link to="/contact" className="inline-block bg-gradient-to-r from-[#00d2ff] to-[#3a7bd5] text-white font-black uppercase tracking-widest px-12 py-5 rounded-full hover:scale-105 transition-all relative z-10 shadow-xl shadow-cyan-400/20">
               Start Your Project
-           </button>
+           </Link>
         </div>
 
       </div>
